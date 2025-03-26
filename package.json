@@ -1,6 +1,6 @@
 {
   "name": "morni-auction-sdk",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Auction sdk",
   "source": "./src/index.tsx",
   "main": "./lib/commonjs/index.js",

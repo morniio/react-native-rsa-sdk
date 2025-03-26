@@ -1,0 +1,163 @@
+import type { Vehicle } from './Vehicle';
+import type { Media } from './Media';
+import type { NestedAuction } from './Auction';
+import type { TowingRequest } from './TowingRequest';
+
+interface StatusTag {
+  color: string;
+  text: string;
+}
+
+interface Inspection {
+  created_at: string;
+  id: number;
+  inspection_report_media_id: number;
+  mvpi_end_date: string;
+  mvpi_media_id: number;
+  mvpi_status_id: number;
+  seller_order_id: number;
+  inspectionReport: string;
+}
+
+export interface Order {
+  id: number;
+  vehicle_id: number;
+  status_id: number | null;
+  vin_number: string;
+  year: number;
+  make_id: number;
+  model_id: number;
+  grade_id: number;
+  transmission_id: number;
+  body_type_id: number;
+  color_id: number;
+  gear_box_type_id: number;
+  sequence_number: string;
+  delivery_type_id: number | null;
+  entity_id: number;
+  vehicle_category_id: number;
+  plate_number: string;
+  v_cylinder: number | null;
+  engine_number: string;
+  policy_number: string;
+  policy_type: string;
+  claim_number: string;
+  v_registration_type: number | null;
+  v_registration_license_expiry_date: string | null;
+  owner_id: number;
+  mileage: number | null;
+  accident_surveyor_id: number | null;
+  accident_report_number: string;
+  expected_value: number | null;
+  market_value: number | null;
+  current_value: number | null;
+  sale_value: number | null;
+  sum_insured: number | null;
+  seller_order_initiate_id: number | null;
+  damage_report_id: number | null;
+  video_link_id: number | null;
+  inspection_report_id: number | null;
+  inspectionReportMedia: string | null;
+  v_withdrawal_letter_id: number | null;
+  v_waiver_letter_id: number | null;
+  org_vehicle_waiver_letter_id: number | null;
+  v_registration_id: number | null;
+  brief: string;
+  buy_now_enabled: boolean | null;
+  buy_now_price: number | null;
+  national_id: number | null;
+  yard_id: number | null;
+  expected_arrival_date: string | null;
+  suggested_auction_date: string | null;
+  auction_start_date: string | null;
+  pickup_date: string | null;
+  pickup_address: string;
+  contact_phone: string;
+  owner_phone: string;
+  vehicle_status_id: number | null;
+  approved_date: string | null;
+  has_relisted_auction: number | null;
+  tour_link: string | null;
+  sales_readiness_date: string | null;
+  entity_pickup_location_id: number | null;
+  registration_type_id: number | null;
+  registration_type: string;
+  vehicle_type_id: number | null;
+  trim: string | null;
+  warranty_condition_id: number | null;
+  warranty_end_date: string | null;
+  mvpi_image_id: number | null;
+  mvpi_end_date: string | null;
+  number_of_keys: number | null;
+  number_of_accidents: number | null;
+  number_of_previous_owners: number | null;
+  car_changes_and_additions: string | null;
+  seller_type_id: number | null;
+  plate_type_desc: string | null;
+  owner_name: string | null;
+  fetched_from_elm: boolean | null;
+  featuredImage: featuredImage;
+  mojaz_report_url: string | null;
+  retrieve_mojaz_report: boolean | null;
+  mojaz_report_file_name: string | null;
+  iban: string | null;
+  mvpi_status: string | null;
+  has_missing_documents: boolean | null;
+  created_at: string;
+  created_by: number;
+  updated_at: string;
+  updated_by: number | null;
+  is_deleted: number;
+  deleted_at: string | null;
+  deleted_by: number | null;
+  ip_address: string;
+  user_agent: string;
+  vehicle: Vehicle;
+  media: Media[];
+  damage_report_media_id: number | null;
+  video_link_media_id: number | null;
+  vehicle_withdrawal_letter_media_id: number | null;
+  vehicle_waiver_letter_media_id: number | null;
+  org_vehicle_waiver_letter_media_id: number | null;
+  vehicle_registration_media_id: number | null;
+  national_media_id: number | null;
+  branch_id: number | null;
+  auto_approve_for_auction: boolean;
+  relisted_auction_count: number;
+  status_tag: StatusTag;
+  auction: NestedAuction;
+  auctions: NestedAuction[];
+  towingRequest?: TowingRequest;
+  inspection: Inspection;
+}
+
+export interface OrderInfo {
+  fetchType?: string;
+  customNumber?: string;
+  modelYear?: number;
+  sequenceNumber?: string;
+  isOwner?: number;
+  is_owner?: number;
+  ownerId?: number;
+  make?: string;
+  model?: string;
+  majorColor?: string;
+  vehicleIDNumber?: string;
+  MVPIImage?: string;
+  towingRequest?: TowingRequest;
+}
+
+interface featuredImage {
+  created_at: string | null;
+  extension: string | null;
+  id: number | null;
+  name: string | null;
+  old_path: null;
+  path: string | null;
+  s3: boolean | null;
+  size: number | null;
+  status: number | null;
+  thumb: string | null;
+  type: string | null;
+  url: string;
+}

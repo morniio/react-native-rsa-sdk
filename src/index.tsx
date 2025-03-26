@@ -1,5 +1,9 @@
-import SdkAuction from './NativeSdkAuction';
-
-export function multiply(a: number, b: number): number {
-  return SdkAuction.multiply(a, b);
-}
+export {
+  init,
+  getAuctions,
+  getAuctionById,
+  placeBid,
+  getUser,
+  updateUser,
+  createTowingRequest,
+} from './services/Api';

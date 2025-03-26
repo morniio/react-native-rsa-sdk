@@ -12,12 +12,38 @@ npm install morni-auction-sdk
 
 
 ```js
-import { multiply } from 'morni-auction-sdk';
+import {
+  getAuctions,
+  getAuctionById,
+  placeBid,
+  getUser,
+  updateUser,
+  createTowingRequest,
+  init,
+} from 'morni-auction-sdk';
 
 // ...
+Init Function
 
-const result = multiply(3, 7);
+  init({
+    token: 'YOUR_TOKEN',
+    baseUrl:
+      'https://YOUR_BASE_URL/api/',
+    language: 'ar' || 'en',
+  });
+
+// Calling Api
+
+getAuctions({
+  auction_type: 'active_auctions',
+  expand: 'order.vehicle,order.featuredImage'
+}).then((res) => {
+  setAuctions(res.data);
+});
+
 ```
+
+
 
 
 ## Contributing
