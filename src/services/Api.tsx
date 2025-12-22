@@ -23,7 +23,7 @@ export const getUser = (): Promise<any> =>
 
 export const getServices = () =>
   sendRequest<any>({
-    endpoint: 'service-requests',
+    endpoint: 'services',
     method: 'GET',
   });
 

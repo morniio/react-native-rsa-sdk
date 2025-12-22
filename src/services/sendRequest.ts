@@ -127,7 +127,7 @@ export const sendRequest = async <T>({
 
     if (!response.ok) {
       const errorText = await response.text();
-      console.error('HTTP error:', response.status, errorText);
+      console.error('HTTP error:', response.status, errorText, url);
       return null;
     }
 

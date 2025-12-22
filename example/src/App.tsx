@@ -60,7 +60,7 @@ export default function App() {
   const fetchUser = () => {
     return getUser()
       .then((res) => {
-        setUserData(res.data);
+        setUserData(res.data.user);
       })
       .catch(() => setUserData(null));
   };
@@ -94,7 +94,7 @@ export default function App() {
       add_on_id: 1,
       pick_up_lat: Number(pickUpLat),
       pick_up_lng: Number(pickUpLong),
-      pick_up_time: '2025-07-07 12:23:00',
+      pick_up_time: '2026-12-23 12:23:00',
     };
     createService(data).then((res) => {
       setLoading(false);
