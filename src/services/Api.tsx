@@ -19,7 +19,7 @@ export const init = ({
 
 export const getAuctions = ({
   auction_type,
-  page = 0,
+  page = 1,
   per_page = 5,
   expand,
 }: {
@@ -89,7 +89,7 @@ export const createTowingRequest = (data: {
   arrival_date: string;
 }): Promise<any> =>
   sendRequest({
-    endpoint: 'towing-request',
+    endpoint: 'auction/towing-request',
     data,
     method: 'POST',
   });
@@ -99,7 +99,7 @@ export const prepareWiredPayment = (
   files?: any[]
 ): Promise<any> =>
   sendRequest({
-    endpoint: 'payment',
+    endpoint: 'auction/pay',
     method: 'POST',
     files,
     data,

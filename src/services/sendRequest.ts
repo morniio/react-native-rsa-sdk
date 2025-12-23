@@ -117,7 +117,6 @@ export const sendRequest = async <T>({
       }
     }
 
-    console.log('qqqqqq 🔍 Request URL:', url);
 
     const response = await fetch(url, {
       method,

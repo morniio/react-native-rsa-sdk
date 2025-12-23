@@ -56,7 +56,7 @@ export default function App() {
   };
 
   const handlePlaceBid = () => {
-    placeBid({ auctionId: 18933, amount: 10010 }).then((res) => {
+    placeBid({ auctionId: 29554, amount: 10010 }).then((res) => {
       setPlacedAmount(res.data.amount);
     });
   };
@@ -79,7 +79,7 @@ export default function App() {
       lat: 24.65212,
       long: 46.8664,
       address: 'Amman',
-      arrival_date: '2025-03-28 10:39:18',
+      arrival_date: '2026-03-28 10:39:18',
     };
     createTowingRequest(data);
   };
